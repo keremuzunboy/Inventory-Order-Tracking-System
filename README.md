@@ -10,27 +10,27 @@
 
 ## 🚀 Features
 
-## User Authentication & Role Management**
+## User Authentication & Role Management
   - Admin, Warehouse Staff, and Customer roles
   - Role-based page visibility and access
 
-## Inventory Management**
+## Inventory Management
   - Add, update, delete products
   - Track stock levels in real-time
   - Low stock alerts
 
-## Order Management**
+## Order Management
   - Create and process customer orders
   - Update order status (Pending, Shipped, Delivered)
 
-## Document Generation**
+## Document Generation
   - Generate PDF invoices directly from Mendix
  
-## Data Import & Export**
+## Data Import & Export
   - Import products from Excel
   - Export order data to Excel for reporting
 
-## Responsive UI**
+## Responsive UI
   - Optimized for desktop, tablet, and mobile (Atlas UI)
 
 ## 🛠️ Tech Stack
@@ -62,7 +62,7 @@
   - Reports Page
 
 
-![Inventory Deshboard](https://github.com/user-attachments/assets/eacb9378-9c99-4e1b-bebc-1e238751914f)
+![Inventory Deshboard](https://github.com/user-attachments/assets/b4467bbc-84f0-4171-bc74-100d2a2acfae)
 ![order list](https://github.com/user-attachments/assets/d306e540-d502-42e0-bf35-56eed883f697)
-![Reports](https://github.com/user-attachments/assets/6c32f569-0a80-4259-b252-124fd5af18ac)
+![Reports](https://github.com/user-attachments/assets/68cf0070-b61e-480f-b282-edf772c0e98a)
 <img width="614" height="866" alt="Invoice PDF" src="https://github.com/user-attachments/assets/46d83a27-231e-486f-9d5a-c14988fb2a1c" />
