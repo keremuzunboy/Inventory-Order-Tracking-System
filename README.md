@@ -1,4 +1,4 @@
-# 📦 Inventory & Order Tracking System
+# Inventory & Order Tracking System
 
 > ⚠️ Because this project was developed specifically for a company, the source code and project files (.mpk) are not being shared for confidentiality reasons.
 
